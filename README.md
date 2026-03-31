@@ -1,0 +1,1 @@
+blooper-booper is a fun test playground repo. Currently, it shows a sprite of a Blooper and when you click it, it says "Booper"!
